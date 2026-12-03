@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Posicionamento" id="sdd-foundry-pos">
+    <mxGraphModel dx="1400" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1460" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="accent" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;absoluteArcSize=1;fillColor=#FF6200;strokeColor=#FF6200;strokeWidth=1.5;fontColor=#1A1A1A;verticalAlign=middle;spacing=12;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="40" y="36" width="8" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="&lt;div style=&quot;font-size:26px;color:#1A1A1A;&quot;&gt;&lt;b&gt;SDD Foundry — Posicionamento estratégico&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#5C5C5C;&quot;&gt;A cola entre a Plataforma de Produtização e a Plataforma de Engenharia&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;arcSize=0;absoluteArcSize=1;fillColor=none;strokeColor=none;strokeWidth=1.5;fontColor=#1A1A1A;verticalAlign=middle;spacing=12;fontFamily=Helvetica;align=left;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="64" y="30" width="1356" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="prod" value="&lt;div style=&quot;font-size:11px;color:#FF6200;&quot;&gt;&lt;b&gt;UPSTREAM&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:19px;color:#FFFFFF;&quot;&gt;&lt;b&gt;Plataforma de Produtização&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:8px&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#E0E0E0;&quot;&gt;Onde nascem os PRDs&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;absoluteArcSize=1;fillColor=#1A1A1A;strokeColor=#1A1A1A;strokeWidth=2;fontColor=#FFFFFF;verticalAlign=middle;spacing=12;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="40" y="150" width="260" height="370" as="geometry" />
+        </mxCell>
+        <mxCell id="eng" value="&lt;div style=&quot;font-size:11px;color:#FF6200;&quot;&gt;&lt;b&gt;DOWNSTREAM&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:19px;color:#FFFFFF;&quot;&gt;&lt;b&gt;Plataforma de Engenharia&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:8px&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#E0E0E0;&quot;&gt;Onde a execução acontece: constrói de fato&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;absoluteArcSize=1;fillColor=#1A1A1A;strokeColor=#1A1A1A;strokeWidth=2;fontColor=#FFFFFF;verticalAlign=middle;spacing=12;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="1160" y="150" width="260" height="370" as="geometry" />
+        </mxCell>
+        <mxCell id="foundry" value="&lt;div style=&quot;font-size:24px;color:#FFFFFF;&quot;&gt;&lt;b&gt;SDD Foundry&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;color:#FFFFFF;&quot;&gt;&lt;b&gt;Conecta o que Produto pede ao que Engenharia entrega&lt;/b&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;absoluteArcSize=1;fillColor=#FF6200;strokeColor=#FF6200;strokeWidth=2;fontColor=#FFFFFF;verticalAlign=top;spacing=12;fontFamily=Helvetica;spacingTop=10;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="420" y="150" width="620" height="370" as="geometry" />
+        </mxCell>
+        <mxCell id="knowledge" value="&lt;div style=&quot;font-size:17px;color:#1A1A1A;&quot;&gt;&lt;b&gt;IU Knowledge&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:8px&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#3D3D3D;&quot;&gt;Memória de artefatos&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;absoluteArcSize=1;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1.5;fontColor=#1A1A1A;verticalAlign=middle;spacing=12;fontFamily=Helvetica;" vertex="1" parent="foundry">
+          <mxGeometry x="20" y="95" width="180" height="245" as="geometry" />
+        </mxCell>
+        <mxCell id="sdd" value="&lt;div style=&quot;font-size:17px;color:#1A1A1A;&quot;&gt;&lt;b&gt;IU SDD&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:8px&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#3D3D3D;&quot;&gt;Jornada de criação de especificações baseadas em artefatos&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;absoluteArcSize=1;fillColor=#FFFFFF;strokeColor=#1A1A1A;strokeWidth=3;fontColor=#1A1A1A;verticalAlign=middle;spacing=12;fontFamily=Helvetica;" vertex="1" parent="foundry">
+          <mxGeometry x="220" y="95" width="180" height="245" as="geometry" />
+        </mxCell>
+        <mxCell id="confere" value="&lt;div style=&quot;font-size:17px;color:#1A1A1A;&quot;&gt;&lt;b&gt;IU Confere&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:8px&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#3D3D3D;&quot;&gt;Confere se o que vai para produção tem aderência ao que Produto pediu&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;absoluteArcSize=1;fillColor=#FFFFFF;strokeColor=#FFFFFF;strokeWidth=1.5;fontColor=#1A1A1A;verticalAlign=middle;spacing=12;fontFamily=Helvetica;" vertex="1" parent="foundry">
+          <mxGeometry x="420" y="95" width="180" height="245" as="geometry" />
+        </mxCell>
+        <mxCell id="ctx" value="&lt;div style=&quot;font-size:16px;color:#1A1A1A;&quot;&gt;&lt;b&gt;Contexto&lt;/b&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;absoluteArcSize=1;fillColor=#FFF1E8;strokeColor=#FF6200;strokeWidth=2;fontColor=#1A1A1A;verticalAlign=top;spacing=12;fontFamily=Helvetica;spacingTop=10;dashed=1;dashPattern=8 6;container=1;collapsible=0;recursiveResize=0;" vertex="1" parent="1">
+          <mxGeometry x="420" y="610" width="620" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="repos" value="&lt;div style=&quot;font-size:14px;color:#1A1A1A;&quot;&gt;&lt;b&gt;Repositórios&lt;/b&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;absoluteArcSize=1;fillColor=#FFFFFF;strokeColor=#FF6200;strokeWidth=1.5;fontColor=#1A1A1A;verticalAlign=middle;spacing=12;fontFamily=Helvetica;" vertex="1" parent="ctx">
+          <mxGeometry x="20" y="55" width="180" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="arc" value="&lt;div style=&quot;font-size:14px;color:#1A1A1A;&quot;&gt;&lt;b&gt;IU Arc&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:11px;color:#5C5C5C;&quot;&gt;serviço externo&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;absoluteArcSize=1;fillColor=#FFFFFF;strokeColor=#FF6200;strokeWidth=1.5;fontColor=#1A1A1A;verticalAlign=middle;spacing=12;fontFamily=Helvetica;" vertex="1" parent="ctx">
+          <mxGeometry x="220" y="55" width="180" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="openspec" value="&lt;div style=&quot;font-size:14px;color:#1A1A1A;&quot;&gt;&lt;b&gt;OpenSpec&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:11px;color:#5C5C5C;&quot;&gt;hoje: TLC&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;absoluteArcSize=1;fillColor=#FFFFFF;strokeColor=#FF6200;strokeWidth=1.5;fontColor=#1A1A1A;verticalAlign=middle;spacing=12;fontFamily=Helvetica;" vertex="1" parent="ctx">
+          <mxGeometry x="420" y="55" width="180" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="MCP / API" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2.5;strokeColor=#1A1A1A;endArrow=block;endFill=1;startArrow=block;startFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=13;fontStyle=1;fontColor=#1A1A1A;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;labelBorderColor=none;spacing=4;" edge="1" parent="1" source="prod" target="foundry">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="MCP / API" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2.5;strokeColor=#1A1A1A;endArrow=block;endFill=1;startArrow=block;startFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=13;fontStyle=1;fontColor=#1A1A1A;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;labelBorderColor=none;spacing=4;" edge="1" parent="1" source="foundry" target="eng">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="injeta contexto" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2.5;strokeColor=#1A1A1A;endArrow=block;endFill=1;startArrow=none;startFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontSize=13;fontStyle=1;fontColor=#1A1A1A;fontFamily=Helvetica;labelBackgroundColor=#FFFFFF;labelBorderColor=none;spacing=4;" edge="1" parent="1" source="ctx" target="sdd">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
